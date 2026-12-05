@@ -11,7 +11,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const HEADLINE =
-  "After 17 Years, Crypto Passes Away; Family Requests Privacy and One Final Bull Run";
+  "Crypto, 17, Dies; In Lieu of Flowers, Please Send One Final Bull Run";
 
 // Headlines for this bounty must be a single line of 1-200 characters.
 if (HEADLINE.length < 1 || HEADLINE.length > 200) {
